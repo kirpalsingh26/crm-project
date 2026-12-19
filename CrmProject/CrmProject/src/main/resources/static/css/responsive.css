@@ -1,0 +1,45 @@
+@media (min-width: 1025px) {
+  [data-sidebar-open] {
+    display: none !important;
+  }
+
+  #mobileCloseBtn {
+    display: none !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  [data-sidebar-collapse] {
+    display: none !important;
+  }
+
+  #mobileCloseBtn {
+    display: inline-flex !important;
+  }
+
+  .topbar-search kbd {
+    display: none;
+  }
+
+  .topbar-search span {
+    display: none;
+  }
+
+  .topbar-search {
+    min-width: 40px;
+    width: 40px;
+    justify-content: center;
+    padding: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-header h1 {
+    font-size: 20px;
+  }
+
+  .page-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

@@ -1,0 +1,120 @@
+/* Global Lucide icon alignment */
+svg.lucide,
+i[data-lucide] {
+  display: block;
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  stroke-width: 1.75;
+  overflow: visible;
+  shape-rendering: geometricPrecision;
+}
+
+/* Icon wells / chips — always dead-center */
+.kpi-card__icon,
+.form-shell__icon,
+.quick-link__icon,
+.quick-action__icon,
+.settings-nav__icon,
+.settings-row__icon,
+.empty-state__icon,
+.file-drop__icon,
+.course-fact__icon,
+.btn-icon,
+.btn-icon-sm {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  line-height: 0;
+}
+
+.kpi-card__icon svg,
+.form-shell__icon svg,
+.quick-link__icon svg,
+.quick-action__icon svg,
+.settings-nav__icon svg,
+.settings-row__icon svg,
+.empty-state__icon svg,
+.file-drop__icon svg,
+.course-fact__icon svg,
+.btn-icon svg,
+.btn-icon-sm svg,
+.kpi-card__icon i[data-lucide],
+.form-shell__icon i[data-lucide],
+.quick-link__icon i[data-lucide],
+.quick-action__icon i[data-lucide],
+.settings-nav__icon i[data-lucide],
+.settings-row__icon i[data-lucide],
+.btn-icon i[data-lucide],
+.btn-icon-sm i[data-lucide] {
+  display: block;
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.kpi-card__icon svg,
+.form-shell__icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.quick-link__icon svg,
+.quick-action__icon svg,
+.settings-nav__icon svg,
+.settings-row__icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.btn-icon svg,
+.btn-icon i[data-lucide] {
+  width: 18px;
+  height: 18px;
+}
+
+.btn:not(.btn-icon) svg.lucide,
+.btn:not(.btn-icon) i[data-lucide] {
+  width: 16px;
+  height: 16px;
+}
+
+/* Input leading icons */
+.input-with-icon {
+  position: relative;
+}
+
+.input-with-icon > svg.lucide,
+.input-with-icon > i[data-lucide] {
+  position: absolute;
+  left: 12px;
+  top: 0;
+  bottom: 0;
+  margin: auto 0;
+  width: 16px;
+  height: 16px;
+  color: var(--text-muted);
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Title rows with leading icons */
+.form-section__title,
+.form-tip__title,
+.settings-section__header h2,
+.course-section__header h2,
+.product-toolbar__search,
+.employees-toolbar__search,
+.contact-cell,
+.dropdown-item,
+.nav-link,
+.breadcrumb {
+  display: flex;
+  align-items: center;
+}
+
+.form-section__title svg,
+.form-tip__title svg,
+.settings-section__header h2 svg,
+.course-section__header h2 svg {
+  flex-shrink: 0;
+}

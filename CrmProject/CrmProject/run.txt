@@ -1,0 +1,29 @@
+HOW TO RUN (any laptop)
+=======================
+
+Need: Java 17+, Docker Desktop running
+
+1. cd into this folder (CrmProject/CrmProject)
+
+2. Start MySQL:
+   First time:
+     docker run -d --name crm-mysql -e MYSQL_ROOT_PASSWORD=root123 -e MYSQL_DATABASE=crmdb_springboot -p 3306:3306 mysql:8.0
+   Later:
+     docker start crm-mysql
+
+3. Run app:
+   mac/linux:  ./mvnw spring-boot:run
+   windows:    mvnw.cmd spring-boot:run
+
+4. Open: http://localhost:8081
+
+Login:
+  Admin     → admin@gmail.com / admin123
+  Employee  → riya@crm.com / emp123
+             aman@crm.com / emp123
+             neha@crm.com / emp123
+
+Sample data auto-loads on startup (employees, courses, enquiries, follow-ups, sales).
+
+If Java not found: export JAVA_HOME to your JDK 17+ path, then retry step 3.
+DB = root / root123 / crmdb_springboot (port 3306)
